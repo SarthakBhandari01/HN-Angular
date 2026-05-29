@@ -1,0 +1,11 @@
+<div class="main-content">
+  <ol>
+    <li *ngFor="let item of items; let i = index" class="post">
+      <item class="item-block" [itemID]="i + 1"></item>
+    </li>
+  </ol>
+  <div class="nav">
+    <a href="" class="prev"> < prev </a>
+    <a href="" class="more"> more > </a>
+  </div>
+</div>

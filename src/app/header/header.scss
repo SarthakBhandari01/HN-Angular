@@ -7,11 +7,13 @@ $mobile-only: 'only screen and (max-width : 768px)';
   line-height: 18px;
   vertical-align: middle;
   position: relative;
+  border-radius: 7px;
   z-index: 1;
   width: 100%;
 
   @media #{$mobile-only} {
     height: 50px;
+    border-radius: 0;
     position: fixed;
     top: 0;
   }
@@ -96,5 +98,21 @@ h1 {
     &:hover {
       font-weight: bold;
     }
+  }
+}
+
+.info {
+  position: absolute;
+  right: 20px;
+  font-size: 16px;
+
+  @media #{$mobile-only} {
+    display: none;
+  }
+
+  a {
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
   }
 }

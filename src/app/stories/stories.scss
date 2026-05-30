@@ -21,7 +21,6 @@ ol {
 
   li {
     position: relative;
-    -webkit-transition: background-color 0.2s ease;
     transition: background-color 0.2s ease;
   }
 }
@@ -36,7 +35,6 @@ ol {
   position: relative;
   width: 100%;
   min-height: 100vh;
-  -webkit-transition: opacity 0.2s ease;
   transition: opacity 0.2s ease;
   box-sizing: border-box;
   padding: 8px 0;
@@ -46,7 +44,6 @@ ol {
 .post {
   padding: 0 0 10px 5px;
   transition: background-color 0.2s ease;
-  border-bottom: 1px solid #cececb;
 
   @media #{$mobile-only} {
     padding: 10px 0 10px 5px;

@@ -1,11 +1,18 @@
-<div class="main-content">
-  <ol>
-    <li *ngFor="let item of items; let i = index" class="post">
-      <item class="item-block" [itemID]="i + 1"></item>
-    </li>
-  </ol>
-  <div class="nav">
-    <a href="" class="prev"> < prev </a>
-    <a href="" class="more"> more > </a>
+@if (loading) {
+  <div class="loading-section">Loading...</div>
+} @else {
+  <div class="main-content">
+    <ol>
+      @for (item of items; track item.id) {
+        <li class="post">
+          <app-item class="item-block" [item]="item"></app-item>
+        </li>
+      }
+    </ol>
+
+    <div class="nav">
+      <a href="" class="prev">&lt; prev</a>
+      <a href="" class="more">more &gt;</a>
+    </div>
   </div>
-</div>
+}

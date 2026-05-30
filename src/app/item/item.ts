@@ -1,13 +1,14 @@
+import { NgIf } from '@angular/common';
 import { Component, Input } from '@angular/core';
 
 @Component({
-  selector: 'item',
-  imports: [],
+  selector: 'app-item',
+  imports: [NgIf],
   templateUrl: './item.html',
   styleUrl: './item.scss',
 })
 export class Item {
-  @Input() itemID: number | null = null;
+  @Input() item: any;
 
   constructor() {}
 

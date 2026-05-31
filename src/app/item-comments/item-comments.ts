@@ -27,7 +27,6 @@ export class ItemComments {
 
       this.hackerNewsApiService.fetchComments(itemID).subscribe({
         next: (data) => {
-          console.log(data);
           this.item = data;
           this.cdr.detectChanges();
         },

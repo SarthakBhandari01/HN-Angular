@@ -2,7 +2,7 @@
   <div class="meta" [class.meta-collapse]="collapse">
     <span class="collapse" (click)="collapse = !collapse"> [{{ collapse ? '+' : '-' }}] </span>
 
-    <a [routerLink]="['/user', comment.user]" routerLinkActive="active"> {{ comment.time_ago }} </a>
+    {{ comment.time_ago }}
 
     <span class="time">
       {{ comment.time_ago }}

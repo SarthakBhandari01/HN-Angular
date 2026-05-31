@@ -8,5 +8,6 @@ export const routes: Routes = [
   { path: 'newest/:page', component: Stories, data: { storiesType: 'newest' } },
   { path: 'show/:page', component: Stories, data: { storiesType: 'show' } },
   { path: 'ask/:page', component: Stories, data: { storiesType: 'ask' } },
+  { path: 'jobs/:page', component: Stories, data: { storiesType: 'jobs' } },
   { path: 'item/:id', component: ItemComments },
 ];
